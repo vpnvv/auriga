@@ -102,6 +102,12 @@ export default function Navbar({ onRefresh, isRefreshing = false }: NavbarProps)
 
         {/* Right side controls */}
         <div className="flex items-center space-x-2 sm:space-x-3">
+          {/* Mailing Paused Indicator Badge */}
+          <div className="hidden sm:flex items-center space-x-1.5 px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-300 text-xs">
+            <span className="w-2 h-2 rounded-full bg-amber-400" />
+            <span className="font-mono">Mailing Paused</span>
+          </div>
+
           {/* 4H Cron Indicator Badge */}
           <div className="hidden lg:flex items-center space-x-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />

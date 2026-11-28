@@ -197,6 +197,10 @@ export default function GitHubStatusPage() {
                 <span className="text-slate-400">Mac Sleep Wake:</span>
                 <span className="text-emerald-400 font-medium">Independent (Runs 24/7)</span>
               </div>
+              <div className="flex justify-between">
+                <span className="text-slate-400">Mailing Action:</span>
+                <span className="text-amber-400 font-medium">Temporarily Paused</span>
+              </div>
             </div>
           </div>
 

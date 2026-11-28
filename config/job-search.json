@@ -57,7 +57,8 @@
   "email": {
     "recipient": "vipinvv555@gmail.com",
     "senderName": "Daily Job Digest",
-    "dryRun": false
+    "dryRun": true,
+    "paused": true
   },
   "whatsapp": {
     "recipient": "+918089564801",

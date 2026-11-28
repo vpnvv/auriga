@@ -140,17 +140,26 @@ def run_pipeline(mode: str = "full", dry_run_email: bool = True):
     # Email Delivery (Gated by config or send-approved mode)
     config_path = os.path.join(PROJECT_ROOT, "config", "job-search.json")
     should_send = (mode == "send-approved")
+    email_paused = False
     if os.path.exists(config_path):
         try:
             with open(config_path, 'r', encoding='utf-8') as f:
                 cfg = json.load(f)
-                if not cfg.get("email", {}).get("dryRun", True):
+                email_cfg = cfg.get("email", {})
+                if email_cfg.get("paused", False):
+                    email_paused = True
+                    should_send = False
+                elif not email_cfg.get("dryRun", True):
                     should_send = True
         except Exception:
             pass
 
     email_sent = False
-    delivery_msg = "Dry-run draft saved locally. No network email sent."
+    delivery_msg = (
+        "Mailing action is temporarily paused (email.paused = true). No network email sent."
+        if email_paused
+        else "Dry-run draft saved locally. No network email sent."
+    )
     if should_send:
         print("\n[Phase K] Executing Email Delivery to vipinvv555@gmail.com...")
         gmail = GmailDeliveryService()
