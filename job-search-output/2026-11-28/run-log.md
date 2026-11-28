@@ -1,6 +1,6 @@
 # Daily Run Execution Log — 2026-11-28
 
-- **Execution Timestamp**: 2026-11-28T08:16:06.657214
+- **Execution Timestamp**: 2026-11-28T17:05:05.166126
 - **Timezone**: Asia/Kolkata
 - **Mode**: send-approved
 - **Source CV Status**: Loaded & Verified (157286 bytes)
@@ -9,4 +9,4 @@
 - **Shortlisted Top Jobs**: 5
 - **ATS Resumes Generated**: 5 (All Valid: True)
 - **Application Tracker**: 5 total tracked items
-- **Email Delivery Status**: SUCCESS: Digest email sent to vipinvv555@gmail.com with 7 attachments via Gmail SMTP SSL.
+- **Email Delivery Status**: Mailing action is temporarily paused (email.paused = true). No network email sent.
